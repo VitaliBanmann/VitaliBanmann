@@ -1,6 +1,10 @@
 <h1 align="center">Hi, ich bin Vitali 👋</h1>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=1200&amp;color=5A9BFF&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Fullstack+Developer;Von+der+Idee+zur+Webanwendung;Frontend+trifft+Backend" alt="Fullstack Developer – von der Idee zur Webanwendung" />
+</p>
+
+<p align="center">
   <strong>Fullstack Developer</strong> · NRW, Deutschland
 </p>
 
