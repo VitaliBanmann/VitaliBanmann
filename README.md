@@ -20,6 +20,16 @@ Ich entwickle Front-/Backend und bin offen für Junior-Stellen, in denen ich Meh
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="32" alt="css3 logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="32" alt="sass logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="python logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="32" alt="django logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32" alt="postgresql logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="32" alt="redis logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="32" alt="docker logo" />
 </div>
 
 ###
@@ -39,7 +49,18 @@ Ich entwickle Front-/Backend und bin offen für Junior-Stellen, in denen ich Meh
 
 ###
 
-### Ausgewaehlte Projekte
+### Ausgewählte Projekte
+
+#### Backend
+
+- **[KanMind](https://github.com/VitaliBanmann/Kan-Mind-Backend)** – REST-API für Projektboards, Aufgaben und Kommentare mit Django REST Framework.
+- **[Coderr](https://github.com/VitaliBanmann/Coderr-Backend)** – REST-API für einen Freelancer-Marktplatz mit Angeboten, Aufträgen und Bewertungen. [Frontend-Repository](https://github.com/VitaliBanmann/Coderr-Frontend)
+- **[Quizly](https://github.com/VitaliBanmann/Quizly)** – REST-API zur Erstellung von Quizfragen aus YouTube-Videos mit Transkription und KI.
+- **[Videoflix](https://github.com/VitaliBanmann/Videoflix)** – Video-Backend mit Authentifizierung, Hintergrundverarbeitung und HLS-Streaming.
+
+Entwickelt im Rahmen des Weiterbildungsprogramms der Developer Akademie GmbH.
+
+#### Frontend
 
 - Join Projektmanagement  
   https://github.com/VitaliBanmann/Join-Projektmanagment
