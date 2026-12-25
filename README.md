@@ -76,16 +76,20 @@ Backend mit Authentifizierung, Hintergrundverarbeitung und HLS-Streaming.
 ### Frontend
 
 **[Join](https://github.com/VitaliBanmann/Join-Projektmanagment)** · Projektmanagement<br>
-Kanban-Tool zur Organisation von Aufgaben mit Drag & Drop.
+Ein Kanban-Board zur Planung und Verwaltung von Aufgaben im Team.<br>
+Aufgaben lassen sich kategorisieren, zuweisen und per Drag & Drop verschieben.
 
 **[DA Bubble](https://github.com/VitaliBanmann/DABubble2498)** · Team-Kommunikation<br>
-Chat-Anwendung mit Channels und Threads.
+Eine Chat-Anwendung für die Zusammenarbeit in Channels und Direktnachrichten.<br>
+Mit Angular und Firebase umgesetzt und um Threads und Reaktionen ergänzt.
 
 **[Pokédex](https://github.com/VitaliBanmann/Pokedex)** · Pokémon entdecken<br>
-Anwendung zur Anzeige von Pokémon-Daten mit API-Anbindung.
+Eine interaktive Anwendung, die Pokémon-Daten von der PokéAPI abruft.<br>
+Pokémon lassen sich über die Suche finden und nach Typen filtern.
 
 **[Ring of Fire](https://github.com/VitaliBanmann/Ring-of-Fire)** · Kartenspiel<br>
-Interaktives Multiplayer-Kartenspiel mit Angular und Firebase.
+Ein interaktives Multiplayer-Kartenspiel, entwickelt mit Angular und Firebase.<br>
+Spieler können gemeinsam spielen und die Spieloberfläche im Browser nutzen.
 
 ---
 
