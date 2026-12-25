@@ -1,88 +1,85 @@
-﻿<h2 align="center">
-Hi! Ich bin Vitali aus NRW, Deutschland 👋<br/>
-Ich entwickle Front-/Backend und bin offen für Junior-Stellen, in denen ich Mehrwert liefern und mich weiterentwickeln kann.
-</h2>
+<h1 align="center">Hi, ich bin Vitali 👋</h1>
 
-###
+<p align="center">
+  <strong>Fullstack Developer</strong> · NRW, Deutschland
+</p>
 
-<div align="center">
-  <h3>Kern-Stack</h3>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="32" alt="angular logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="32" alt="typescript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="32" alt="firebase logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="32" alt="html5 logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="32" alt="css3 logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="32" alt="sass logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="python logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="32" alt="django logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32" alt="postgresql logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="32" alt="redis logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="32" alt="docker logo" />
-</div>
+<p align="center">
+  Ich entwickle Webanwendungen – von der Benutzeroberfläche bis zur API.<br>
+  Offen für Junior-Stellen, in denen ich mitgestalten und mich weiterentwickeln kann.
+</p>
 
-###
+<p align="center">
+  <a href="https://vitali-banmann.de/"><strong>Mein Portfolio ansehen →</strong></a>
+</p>
 
-<div align="center">
-  <h3>Tools</h3>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="npm logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo" />
-</div>
+---
 
-###
+## Mein Tech-Stack
 
-### Ausgewählte Projekte
+**Frontend** · Angular · TypeScript · JavaScript · HTML · CSS · Sass · Firebase
 
-#### Backend
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="32" alt="Angular" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="32" alt="TypeScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="32" alt="HTML" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="32" alt="CSS" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="32" alt="Sass" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="32" alt="Firebase" />
+</p>
 
-- **[KanMind](https://github.com/VitaliBanmann/Kan-Mind-Backend)** – REST-API für Projektboards, Aufgaben und Kommentare mit Django REST Framework.
-- **[Coderr](https://github.com/VitaliBanmann/Coderr-Backend)** – REST-API für einen Freelancer-Marktplatz mit Angeboten, Aufträgen und Bewertungen. [Frontend-Repository](https://github.com/VitaliBanmann/Coderr-Frontend)
-- **[Quizly](https://github.com/VitaliBanmann/Quizly)** – REST-API zur Erstellung von Quizfragen aus YouTube-Videos mit Transkription und KI.
-- **[Videoflix](https://github.com/VitaliBanmann/Videoflix)** – Video-Backend mit Authentifizierung, Hintergrundverarbeitung und HLS-Streaming.
+**Backend & Daten** · Python · Django · Django REST Framework · PostgreSQL · Redis · PHP
 
-Entwickelt im Rahmen des Weiterbildungsprogramms der Developer Akademie GmbH.
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="32" alt="Django" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32" alt="PostgreSQL" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="32" alt="Redis" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="32" alt="PHP" />
+</p>
 
-#### Frontend
+**Tools** · Git · GitHub · Docker · npm · VS Code
 
-- Join Projektmanagement  
-  https://github.com/VitaliBanmann/Join-Projektmanagment
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="32" alt="Git" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="32" alt="GitHub" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="32" alt="Docker" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="32" alt="npm" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="32" alt="VS Code" />
+</p>
 
-- DA Bubble  
-  https://github.com/VitaliBanmann/DABubble2498
+---
 
-- Pokedex  
-  https://github.com/VitaliBanmann/Pokedex
+## Ausgewählte Projekte
 
-- Ring of Fire  
-  https://github.com/VitaliBanmann/Ring-of-Fire
+### Backend
 
-###
+**[KanMind](https://github.com/VitaliBanmann/Kan-Mind-Backend)** · Aufgaben und Teams organisieren<br>
+REST-API für Projektboards, Aufgaben und Kommentare mit Django REST Framework.
 
-### Portfolio
+**[Coderr](https://github.com/VitaliBanmann/Coderr-Backend)** · Freelancer-Marktplatz<br>
+REST-API für Profile, Angebote, Aufträge und Bewertungen. [Frontend ansehen](https://github.com/VitaliBanmann/Coderr-Frontend)
 
-https://vitali-banmann.de/
+**[Quizly](https://github.com/VitaliBanmann/Quizly)** · Lernen mit KI<br>
+REST-API zur Erstellung von Quizfragen aus YouTube-Videos mit Transkription und KI.
 
-###
+**[Videoflix](https://github.com/VitaliBanmann/Videoflix)** · Video-Streaming<br>
+Backend mit Authentifizierung, Hintergrundverarbeitung und HLS-Streaming.
 
-<br clear="both">
+*Entwickelt im Rahmen des Weiterbildungsprogramms der Developer Akademie GmbH.*
+
+### Frontend
+
+**[Join](https://github.com/VitaliBanmann/Join-Projektmanagment)** · Kanban-Tool für Projektmanagement<br>
+**[DA Bubble](https://github.com/VitaliBanmann/DABubble2498)** · Team-Chat mit Channels und Threads<br>
+**[Pokédex](https://github.com/VitaliBanmann/Pokedex)** · Pokémon-Daten mit API-Anbindung<br>
+**[Ring of Fire](https://github.com/VitaliBanmann/Ring-of-Fire)** · Angular-Projekt
+
+---
+
+## Kontakt
+
+Mehr über mich und meine Projekte findest du auf meinem **[Portfolio](https://vitali-banmann.de/)**.
 
 <img src="https://raw.githubusercontent.com/VitaliBanmann/VitaliBanmann/output/snake.svg" alt="Snake animation" />
-
